@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View the Kailee's Joint gallery featuring the brand logo, food photos, drinks, and sweet treats.">
+    <meta name="theme-color" content="#8f1d3d">
+    <title>Kailee's Joint | Gallery</title>
+    <link rel="icon" href="images/kailees-joint-logo.jpeg" type="image/jpeg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html" aria-label="Kailee's Joint home page">
+                <img src="images/kailees-joint-logo.jpeg" alt="Kailee's Joint logo">
+                <span>Kailee's Joint</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link" href="menu.html">Menu</a>
+                <a class="nav-link active" href="gallery.html" aria-current="page">Gallery</a>
+                <a class="nav-link" href="feedback.html">Feedback</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero section-shell">
+            <div class="container page-hero__grid">
+                <div class="page-hero__copy">
+                    <span class="eyebrow">Food Gallery</span>
+                    <h1>Take a closer look at Kailee's Joint</h1>
+                    <p>
+                        This gallery showcases the colour, variety, and style of the brand. Click any image to view it in a larger lightbox preview.
+                    </p>
+                </div>
+
+                <div class="page-hero__visual">
+                    <img src="images/burger-meal.jpg" alt="Burger meal with fries and drink">
+                </div>
+            </div>
+        </section>
+
+        <section class="section-shell section-shell--soft">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">Visual Showcase</span>
+                    <h2>Moments, meals, and flavour inspiration</h2>
+                    <p>Every image below comes from the uploaded brand and food files provided for this website project.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <!-- Replace any image path below if you add new gallery photos later. -->
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/kailees-joint-logo.jpeg" data-lightbox-alt="Kailee's Joint logo" data-lightbox-caption="The heart of the brand: warm colours, bold identity, and a welcoming food story.">
+                            <img src="images/kailees-joint-logo.jpeg" alt="Kailee's Joint logo" loading="lazy">
+                        </button>
+                        <figcaption>Kailee's Joint brand logo</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/ribs-platter.jpg" data-lightbox-alt="Barbecue ribs served on a platter" data-lightbox-caption="Slow-cooked ribs with a glossy finish for customers who love bold flavour.">
+                            <img src="images/ribs-platter.jpg" alt="Barbecue ribs served on a platter" loading="lazy">
+                        </button>
+                        <figcaption>Sticky, saucy ribs</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/loaded-hotdogs.jpg" data-lightbox-alt="Loaded hotdogs topped with vegetables and sauce" data-lightbox-caption="Street-style hotdogs that bring colour, crunch, and fun to the menu.">
+                            <img src="images/loaded-hotdogs.jpg" alt="Loaded hotdogs topped with vegetables and sauce" loading="lazy">
+                        </button>
+                        <figcaption>Hotdogs with a loaded finish</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/fresh-fries.jpg" data-lightbox-alt="Fresh fries in a paper-lined bowl" data-lightbox-caption="Fresh chips are simple, popular, and the perfect side for many orders.">
+                            <img src="images/fresh-fries.jpg" alt="Fresh fries in a paper-lined bowl" loading="lazy">
+                        </button>
+                        <figcaption>Fresh chips done right</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/mocktail-mix.jpg" data-lightbox-alt="Colourful mocktails displayed together" data-lightbox-caption="Bright, youthful mocktails add energy and personality to the brand.">
+                            <img src="images/mocktail-mix.jpg" alt="Colourful mocktails displayed together" loading="lazy">
+                        </button>
+                        <figcaption>Bright mocktail collection</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/soft-drinks.jpg" data-lightbox-alt="Assorted bottled and canned soft drinks" data-lightbox-caption="Popular soft drinks help customers mix and match the perfect meal combination.">
+                            <img src="images/soft-drinks.jpg" alt="Assorted bottled and canned soft drinks" loading="lazy">
+                        </button>
+                        <figcaption>Classic cold drinks</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/cultural-plate.jpg" data-lightbox-alt="Traditional plate with meat, starch, and greens" data-lightbox-caption="Cultural food brings warmth, familiarity, and local flavour to the menu.">
+                            <img src="images/cultural-plate.jpg" alt="Traditional plate with meat, starch, and greens" loading="lazy">
+                        </button>
+                        <figcaption>Traditional comfort food</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/signature-burger.jpg" data-lightbox-alt="Stacked burger with lettuce and tomato" data-lightbox-caption="A bold burger option with fresh toppings and a satisfying bite.">
+                            <img src="images/signature-burger.jpg" alt="Stacked burger with lettuce and tomato" loading="lazy">
+                        </button>
+                        <figcaption>Signature burger style</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/cake-slice.jpg" data-lightbox-alt="Cake slice with frosting and sauce" data-lightbox-caption="Sweet treats help Kailee's Joint stand out as a food and bakery-inspired brand.">
+                            <img src="images/cake-slice.jpg" alt="Cake slice with frosting and sauce" loading="lazy">
+                        </button>
+                        <figcaption>Rich and celebratory cake</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/fruit-coolers.jpg" data-lightbox-alt="Colourful fruit coolers in takeaway cups" data-lightbox-caption="Playful coolers that fit the youthful and refreshing side of the brand.">
+                            <img src="images/fruit-coolers.jpg" alt="Colourful fruit coolers in takeaway cups" loading="lazy">
+                        </button>
+                        <figcaption>Colourful fruit coolers</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/potjie-stew.jpg" data-lightbox-alt="Traditional pot of stew with vegetables" data-lightbox-caption="Hearty pots and platters add a comforting, homemade touch to the menu.">
+                            <img src="images/potjie-stew.jpg" alt="Traditional pot of stew with vegetables" loading="lazy">
+                        </button>
+                        <figcaption>Hearty traditional pot</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/samp-bowl.jpg" data-lightbox-alt="Bowl of samp" data-lightbox-caption="Traditional sides bring balance to the wider menu and reflect local taste.">
+                            <img src="images/samp-bowl.jpg" alt="Bowl of samp" loading="lazy">
+                        </button>
+                        <figcaption>Traditional side dish</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/grill-sausages.jpg" data-lightbox-alt="Sausages and grilled meats on a barbecue" data-lightbox-caption="Street grill inspiration that supports the fast-food side of the menu.">
+                            <img src="images/grill-sausages.jpg" alt="Sausages and grilled meats on a barbecue" loading="lazy">
+                        </button>
+                        <figcaption>Street grill inspiration</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/ginger-drink.jpg" data-lightbox-alt="Bottles of ginger drink next to fresh ginger" data-lightbox-caption="Fresh ginger flavour adds a homemade feel to the drink menu.">
+                            <img src="images/ginger-drink.jpg" alt="Bottles of ginger drink next to fresh ginger" loading="lazy">
+                        </button>
+                        <figcaption>Homemade ginger drink</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/sweet-shakes.jpg" data-lightbox-alt="Creamy shakes and dessert-style drinks" data-lightbox-caption="Creamy drinks bring dessert energy and more choice to the brand.">
+                            <img src="images/sweet-shakes.jpg" alt="Creamy shakes and dessert-style drinks" loading="lazy">
+                        </button>
+                        <figcaption>Sweet dessert-style sips</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/warm-tea.jpg" data-lightbox-alt="Cup of tea on a table" data-lightbox-caption="A warm drink image that adds balance to the energetic colour palette of the gallery.">
+                            <img src="images/warm-tea.jpg" alt="Cup of tea on a table" loading="lazy">
+                        </button>
+                        <figcaption>Warm and calm tea moment</figcaption>
+                    </figure>
+
+                    <figure class="gallery-card">
+                        <button class="gallery-trigger" type="button" data-lightbox-image="images/traditional-side.jpg" data-lightbox-alt="Traditional food side dish in a pot" data-lightbox-caption="Another cultural food inspiration image that reflects menu variety.">
+                            <img src="images/traditional-side.jpg" alt="Traditional food side dish in a pot" loading="lazy">
+                        </button>
+                        <figcaption>Cultural flavour inspiration</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+        <button class="lightbox__close" type="button" data-lightbox-close aria-label="Close image preview">&times;</button>
+        <div class="lightbox__panel">
+            <img id="lightbox-image" src="" alt="">
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h2>Kailee's Joint</h2>
+                <p>Fresh food, sweet treats, and colourful drinks made with passion in Village, Gaborone.</p>
+                <p class="footer-note">Orders by phone, collection in person.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="feedback.html">Feedback</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p><a href="tel:+26773339999">+267 73339999</a></p>
+                <p><a href="mailto:kwena.gw@gmail.com">kwena.gw@gmail.com</a></p>
+                <p>Plot 2609, Village, Gaborone<br>Behind Naledi Motors</p>
+                <p class="social-placeholder">Socials coming soon: Facebook | Instagram | TikTok</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span data-current-year>2026</span> Kailee's Joint. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

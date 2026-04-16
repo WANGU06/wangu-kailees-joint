@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the full Kailee's Joint menu with colourful food categories and BWP prices.">
+    <meta name="theme-color" content="#8f1d3d">
+    <title>Kailee's Joint | Menu</title>
+    <link rel="icon" href="images/kailees-joint-logo.jpeg" type="image/jpeg">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="index.html" aria-label="Kailee's Joint home page">
+                <img src="images/kailees-joint-logo.jpeg" alt="Kailee's Joint logo">
+                <span>Kailee's Joint</span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+                <a class="nav-link" href="index.html">Home</a>
+                <a class="nav-link" href="about.html">About</a>
+                <a class="nav-link active" href="menu.html" aria-current="page">Menu</a>
+                <a class="nav-link" href="gallery.html">Gallery</a>
+                <a class="nav-link" href="feedback.html">Feedback</a>
+                <a class="nav-link" href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="page-hero section-shell">
+            <div class="container page-hero__grid">
+                <div class="page-hero__copy">
+                    <span class="eyebrow">Our Menu</span>
+                    <h1>Colourful food, sweet treats, and refreshing drinks</h1>
+                    <p>
+                        This menu is designed to be easy to browse and exciting to explore. All prices are shown in Botswana Pula (BWP),
+                        and orders are placed by phone for collection in person.
+                    </p>
+                </div>
+
+                <div class="page-hero__visual">
+                    <img src="images/mocktail-mix.jpg" alt="Selection of bright mocktails and drinks">
+                </div>
+            </div>
+        </section>
+
+        <section class="section-shell section-shell--soft">
+            <div class="container">
+                <div class="special-strip">
+                    <article class="special-pill">
+                        <h2>Phone Orders</h2>
+                        <p>Call <a href="tel:+26773339999">+267 73339999</a> to place your order.</p>
+                    </article>
+
+                    <article class="special-pill">
+                        <h2>Collection Only</h2>
+                        <p>No delivery service for now. Orders are collected at the store.</p>
+                    </article>
+
+                    <article class="special-pill">
+                        <h2>Need Help Choosing?</h2>
+                        <p>Visit the gallery for food inspiration before you call.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-shell">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">Browse By Taste</span>
+                    <h2>Filter the menu by category</h2>
+                    <p>Use the buttons below to quickly view your favourite type of food or drink.</p>
+                </div>
+
+                <div class="filter-bar" aria-label="Menu category filter">
+                    <button class="filter-button is-active" type="button" data-menu-filter="all" aria-pressed="true">All</button>
+                    <button class="filter-button" type="button" data-menu-filter="street" aria-pressed="false">Street Bites</button>
+                    <button class="filter-button" type="button" data-menu-filter="grill" aria-pressed="false">Grill &amp; Burgers</button>
+                    <button class="filter-button" type="button" data-menu-filter="traditional" aria-pressed="false">Cultural Food</button>
+                    <button class="filter-button" type="button" data-menu-filter="sweet" aria-pressed="false">Sweet Treats</button>
+                    <button class="filter-button" type="button" data-menu-filter="drinks" aria-pressed="false">Drinks</button>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="menu-card" data-menu-group="street">
+                        <img src="images/grill-sausages.jpg" alt="Grilled street food on a barbecue">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Kotas</span>
+                            <h3>Kotas</h3>
+                            <ul class="menu-list">
+                                <li><span>Classic Kota</span><strong>BWP 35</strong></li>
+                                <li><span>Cheese Melt Kota</span><strong>BWP 40</strong></li>
+                                <li><span>Village Deluxe Kota</span><strong>BWP 50</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="street">
+                        <img src="images/fresh-fries.jpg" alt="Bowl of fresh chips or fries">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Fresh Chips / Fries</span>
+                            <h3>Fresh Chips</h3>
+                            <ul class="menu-list">
+                                <li><span>Small Fries</span><strong>BWP 15</strong></li>
+                                <li><span>Medium Fries</span><strong>BWP 25</strong></li>
+                                <li><span>Large Fries</span><strong>BWP 35</strong></li>
+                                <li><span>Loaded Cheese Fries</span><strong>BWP 38</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="traditional">
+                        <img src="images/cultural-plate.jpg" alt="Traditional plated meal with meat, starch, and greens">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Cultural Food</span>
+                            <h3>Cultural Food</h3>
+                            <ul class="menu-list">
+                                <li><span>Bogobe with Seswaa</span><strong>BWP 45</strong></li>
+                                <li><span>Pap and Stew</span><strong>BWP 40</strong></li>
+                                <li><span>Traditional Platter</span><strong>BWP 65</strong></li>
+                                <li><span>Samp &amp; Slow Cooked Beef</span><strong>BWP 48</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="grill">
+                        <img src="images/ribs-platter.jpg" alt="Tender ribs served with sauce">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Ribs</span>
+                            <h3>Ribs</h3>
+                            <ul class="menu-list">
+                                <li><span>Half Portion</span><strong>BWP 75</strong></li>
+                                <li><span>Full Portion</span><strong>BWP 140</strong></li>
+                                <li><span>Ribs Combo with Fries</span><strong>BWP 155</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="street">
+                        <img src="images/loaded-hotdogs.jpg" alt="Loaded hotdogs topped with vegetables and sauce">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Hotdogs</span>
+                            <h3>Hotdogs</h3>
+                            <ul class="menu-list">
+                                <li><span>Classic Hotdog</span><strong>BWP 25</strong></li>
+                                <li><span>Cheese Hotdog</span><strong>BWP 30</strong></li>
+                                <li><span>Loaded Hotdog Special</span><strong>BWP 35</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="street">
+                        <img src="images/burger-meal.jpg" alt="Burger and fries served as a full meal">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Chip Rolls</span>
+                            <h3>Chip Rolls</h3>
+                            <ul class="menu-list">
+                                <li><span>Plain Chip Roll</span><strong>BWP 20</strong></li>
+                                <li><span>Special Chip Roll</span><strong>BWP 30</strong></li>
+                                <li><span>Chip Roll with Sausage</span><strong>BWP 35</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="grill">
+                        <img src="images/signature-burger.jpg" alt="Large burger with lettuce, tomato, and sauce">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Burgers</span>
+                            <h3>Burgers</h3>
+                            <ul class="menu-list">
+                                <li><span>Beef Burger</span><strong>BWP 45</strong></li>
+                                <li><span>Chicken Burger</span><strong>BWP 42</strong></li>
+                                <li><span>Double Burger</span><strong>BWP 60</strong></li>
+                                <li><span>Cheese Burger Deluxe</span><strong>BWP 55</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="sweet">
+                        <img src="images/CAKE5.jpg" alt="Cake slice topped with rich icing">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Cakes</span>
+                            <h3>Cakes</h3>
+                            <ul class="menu-list">
+                                <li><span>Chocolate Cake Slice</span><strong>BWP 20</strong></li>
+                                <li><span>Vanilla Cake Slice</span><strong>BWP 18</strong></li>
+                                <li><span>Whole Celebration Cake</span><strong>BWP 180</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="sweet">
+                        <img src="images/cupcake1.jpg" alt="Sweet baked treat representing cupcakes and cakes">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Cupcakes</span>
+                            <h3>Cupcakes</h3>
+                            <ul class="menu-list">
+                                <li><span>Single Cupcake</span><strong>BWP 10</strong></li>
+                                <li><span>Box of 6 Cupcakes</span><strong>BWP 55</strong></li>
+                                <li><span>Decorated Party Cupcake</span><strong>BWP 12</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="drinks">
+                        <img src="images/mocktail-mix.jpg" alt="Colourful mocktails in different glasses">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Mocktails</span>
+                            <h3>Mocktails</h3>
+                            <ul class="menu-list">
+                                <li><span>Strawberry Fizz</span><strong>BWP 28</strong></li>
+                                <li><span>Tropical Sunset</span><strong>BWP 30</strong></li>
+                                <li><span>Berry Splash</span><strong>BWP 30</strong></li>
+                                <li><span>Mint Citrus Cooler</span><strong>BWP 32</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="menu-card" data-menu-group="drinks">
+                        <img src="images/soft-drinks.jpg" alt="Soft drinks lined up in bottles and cans">
+                        <div class="menu-card__content">
+                            <span class="menu-label">Drinks</span>
+                            <h3>Drinks</h3>
+                            <ul class="menu-list">
+                                <li><span>Ginger Ale</span><strong>BWP 15</strong></li>
+                                <li><span>Coke / Fanta / Sprite</span><strong>BWP 12</strong></li>
+                                <li><span>Water</span><strong>BWP 10</strong></li>
+                                <li><span>Juice</span><strong>BWP 15</strong></li>
+                                <li><span>Fresh Ginger Drink</span><strong>BWP 18</strong></li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h2>Kailee's Joint</h2>
+                <p>Fresh food, sweet treats, and colourful drinks made with passion in Village, Gaborone.</p>
+                <p class="footer-note">Orders by phone, collection in person.</p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="gallery.html">Gallery</a>
+                    <a href="feedback.html">Feedback</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p><a href="tel:+26773339999">+267 73339999</a></p>
+                <p><a href="mailto:kwena.gw@gmail.com">kwena.gw@gmail.com</a></p>
+                <p>Plot 2609, Village, Gaborone<br>Behind Naledi Motors</p>
+                <p class="social-placeholder">Socials coming soon: Facebook | Instagram | TikTok</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span data-current-year>2026</span> Kailee's Joint. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
